@@ -1,5 +1,7 @@
 # STRIDE X — Interactive Sneaker Store
 
+🚀 **Live Website:** [https://chowdamashok.github.io/Stride_Landing_page/](https://chowdamashok.github.io/Stride_Landing_page/)
+
 A responsive sneaker storefront built with vanilla HTML, CSS and JavaScript. It includes an immersive landing page, product collection, product details, size selection, wishlist, cart, coupon codes and a demo checkout flow.
 
 ## Highlights
@@ -14,9 +16,11 @@ A responsive sneaker storefront built with vanilla HTML, CSS and JavaScript. It 
 1. Download or clone this repository.
 2. Open the project folder in VS Code.
 3. Start a local server (recommended):
+
    ```bash
    npx serve .
    ```
+
 4. Open the local URL printed in the terminal.
 
 You can also open `index.html` directly, but a local server is recommended for consistent asset loading.
