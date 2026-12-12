@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0a0a0a">
+  <meta name="description" content="Explore STRIDE X performance sneakers with immersive product views and interactive shopping.">
+  <title>STRIDE X — Break Your Limits</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow+Condensed:wght@500;700&family=Inter:wght@400;600&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="pages.css">
+</head>
+
+<body class="loading">
+
+  <div id="loader">
+    <div class="ld-a"></div>
+    <div class="ld-b"></div>
+    <div class="ld-in">
+      <div class="logo">STRIDE<i>X</i></div>
+      <svg class="ld-shoe" viewBox="0 0 640 300">
+        <path pathLength="1" id="ldPath"
+          d="M60 215C60 192 140 200 200 196C280 192 340 186 430 172C510 160 580 166 596 196C602 222 566 250 500 254L140 258C86 260 60 242 60 215ZM120 190C110 140 130 100 175 86L240 70C275 52 310 78 345 108C410 130 520 140 585 170" />
+      </svg>
+      <div class="ld-bar"><i id="ldBar"></i></div>
+      <div class="ld-row c"><span id="ldTxt">Lacing up</span><b id="ldNum">0%</b></div>
+    </div>
+  </div>
+
+  <div id="prog"></div>
+  <div id="cur"></div>
+  <div id="pt"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><b id="ptl" class="d"></b></div>
+  <canvas id="conf"></canvas>
+
+  <nav>
+    <a class="logo" href="#/">STRIDE<i>X</i></a>
+    <ul class="c">
+      <li><a href="#/">Home</a></li>
+      <li><a href="#/shop">Shop</a></li>
+      <li><a href="#/tech">Technology</a></li>
+      <li><a href="#/story">Our Story</a></li>
+    </ul>
+    <div class="ico c"><a class="bag" id="bag" href="#/cart">Bag <b id="bagc">0</b></a><button class="burger"
+        id="burger" aria-label="Menu"><i></i><i></i></button></div>
+  </nav>
+  <div class="menu" id="menu"><a href="#/" class="d">Home</a><a href="#/shop" class="d">Shop</a><a href="#/tech"
+      class="d">Technology</a><a href="#/cart" class="d">Bag</a></div>
+
+  <div id="shoe">
+    <div id="float">
+      <div id="tilt"></div>
+    </div>
+  </div>
+  <div class="wipe" id="wipe"></div>
+  <div class="ring" id="ring"></div>
+
+  <main>
+    <!-- ===== HOME ===== -->
+    <div class="view" id="v-home">
+      <header id="hero">
+        <canvas id="fx"></canvas>
+        <div class="glow"></div>
+        <div class="rays"></div>
+        <div class="eyebrow c" id="eyebrow"></div>
+        <h1 class="title d"><span><b>Break</b></span><span><b>Your Limits<em>.</em></b></span></h1>
+        <div class="ghost d" id="ghost"></div>
+        <p class="tagline">Movement without boundaries.<br>Design without compromise.</p>
+        <div class="cta"><button class="btn p c mag" data-href="#/shop">Explore Collection</button><button
+            class="btn g c mag" data-go="#tech">Discover the Design</button></div>
+        <div class="info">
+          <div class="c tag2" id="tag2"></div>
+          <div class="bt d" id="tag"></div>
+          <p id="blurb"></p>
+          <div class="c nm" id="name"></div>
+          <div class="row">
+            <div class="price" id="price"></div>
+            <div class="sw" id="sw"></div>
+          </div>
+          <button class="btn p c mag" id="viewp">View Product</button>
+        </div>
+        <div class="drag c"><button id="prev" aria-label="Previous">&lsaquo;</button><span class="dl">Drag to explore —
+            swipe to change your world</span>
+          <div class="dots" id="dots"></div><button id="next" aria-label="Next">&rsaquo;</button>
+        </div>
+      </header>
+
+      <section class="s" id="more">
+        <div>
+          <h2 class="d" id="mt">More than a sneaker</h2>
+          <p>Every STRIDE X is engineered in motion — sculpted midsoles, featherweight knit and a fit that disappears
+            the moment you lace up.</p>
+          <div class="worlds" id="worlds"></div>
+        </div>
+      </section>
+
+      <section class="s" id="feat">
+        <div class="fh">
+          <h2 class="d">Fresh <em>drops</em></h2><a class="btn g c mag" href="#/shop">View all</a>
+        </div>
+        <div class="rail" id="rail"></div>
+      </section>
+
+      <section class="s" id="tech">
+        <h2 class="d">Built <span>different</span></h2>
+        <div class="grid">
+          <div class="card">
+            <div class="n" data-n="38">0</div>
+            <h3 class="c">Grams of foam saved</h3>
+            <p>Hollow-core midsole lattice, 3D-printed for rebound without the weight.</p>
+          </div>
+          <div class="card">
+            <div class="n" data-n="92">0</div>
+            <h3 class="c">% energy return</h3>
+            <p>Responsive compound tuned for explosive toe-off, step after step.</p>
+          </div>
+          <div class="card">
+            <div class="n" data-n="360">0</div>
+            <h3 class="c">° adaptive knit</h3>
+            <p>Seamless upper that wraps your foot and breathes through every mile.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="s" id="end">
+        <div class="marq" id="marq"></div>
+        <h2 class="d">Your next<br>dimension<em>.</em></h2>
+        <button class="btn p c mag" data-href="#/shop">Shop STRIDE X</button>
+      </section>
+    </div>
+
+    <!-- ===== DYNAMIC PAGES (rendered by app.js) ===== -->
+    <div class="view" id="v-shop"></div>
+    <div class="view" id="v-product"></div>
+    <div class="view" id="v-cart"></div>
+    <div class="view" id="v-checkout"></div>
+    <div class="view" id="v-done"></div>
+  </main>
+
+  <footer>
+    <div class="ft">
+      <div>
+        <div class="logo">STRIDE<i>X</i></div>
+        <p>Movement without boundaries.<br>Design without compromise.</p>
+      </div>
+      <div class="fl c"><a href="#/shop">Shop</a><a href="#/tech">Technology</a><a href="#/cart">Bag</a></div>
+      <form id="news">
+        <div class="c">Join the drop list</div>
+        <div class="nr"><input class="inp" type="email" required placeholder="you@email.com"><button
+            class="btn p c">Join</button></div>
+      </form>
+    </div>
+    <div class="cp c">© 2026 STRIDE X · Demo store — no real payments</div>
+  </footer>
+
+  <div class="toast c" id="toast"></div>
+  <script src="script.js"></script>
+  <script src="app.js"></script>
+</body>
+
+</html>
